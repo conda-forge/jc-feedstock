@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: jc
-  version: "1.27.0"
+  version: "1.27.1"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/jc-${{ version }}.tar.gz
-  sha256: 6645a322672d4b8811f9b8ad09665b9463b6f388d5e916e2a2d9fc4b43ba3ec0
+  sha256: 889d207c5a85315bde1839435b762d297746f571787609b908c289b03c3180e1
 
 build:
   number: 0
